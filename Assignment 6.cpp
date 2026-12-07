@@ -1,35 +1,38 @@
 #include <iostream>
 using namespace std;
 
-class student
+class employee
 {
 public:
+    int id;
     string name;
-    int rno;
-    static string clgname;
+    float salary;
 
-    student(string n, int r)
+    employee(int i, string n, float s)
     {
+        id = i;
         name = n;
-        rno = r;
+        salary = s;
+        cout << "===CONTRUCTOR IS ACTIVATED!!===";
     }
-
     void disp()
     {
-        cout << "name of the student:- " << name << endl;
-        cout << "roll no of the student:- " << rno << endl;
-        cout << "college name of the student:- " << clgname << endl;
+        cout << "id of employee :-" << id << endl;
+        cout << "name of employee :-" << name << endl;
+        cout << "salary of employee:-" << salary << endl;
+    }
+
+    ~employee()
+    {
+        cout << "DESTRUCTOR IS ACTIVATED!!" << endl;
     }
 };
-string student::clgname = "MIT";
-
 int main()
 {
-    student s1("anirudh", 123);
-    s1.disp();
-
-    student s2("dada", 124);
-    s2.disp();
+    employee e1(12, "ANIRUDH", 7000000);
+    employee e2(13, "Virat", 10000);
+    e1.disp();
+    e2.disp();
 
     return 0;
 }
