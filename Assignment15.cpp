@@ -8,9 +8,9 @@ int main() {
     string text, line;
 
     do {
-        cout << "\n1. Create/Overwrite (ios::out)\n2. Update/Append (ios::app)\n3. Read/Access (ios::in)\n4. Exit\nChoice: ";
+        cout << "\n1. Create/Overwrite\n2. Update/Append\n3. Read/Access\n4. Exit\nChoice: ";
         cin >> choice;
-        cin.ignore(); // Clear input buffer
+        cin.ignore(); 
 
         if (choice == 1) {
             ofstream file("doc.txt", ios::out);
